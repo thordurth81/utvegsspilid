@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f4c81" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Útvegsspilið" />
+  <title>Útvegsspilið</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="aurora"></div>
+  <main class="app-shell">
+    <header class="hero card">
+      <div>
+        <h1>Útvegsspilið</h1>
+        <p class="subtitle">Skipareiknir fyrir leikinn</p>
+      </div>
+      <div class="header-actions">
+        <button id="installBtn" class="primary-btn hidden" type="button">Setja upp app</button>
+        <button id="resetBtn" class="ghost-btn" type="button">Núllstilla</button>
+      </div>
+    </header>
+
+    <section class="summary-grid">
+      <article class="card result-card">
+        <h2>Lendingarreitir</h2>
+        <div class="result-line"><span>1 á skip</span><strong id="total1">0 kr.</strong></div>
+        <div class="result-line"><span>2 á skip</span><strong id="total2">0 kr.</strong></div>
+        <div class="result-line"><span>3 á skip</span><strong id="total3">0 kr.</strong></div>
+      </article>
+
+      <article class="card result-card">
+        <h2>Margfaldarar</h2>
+        <p class="note">Byggt á samtölu fyrir <strong>3 á skip</strong>.</p>
+        <div class="result-line"><span>1×</span><strong id="mult1">0 kr.</strong></div>
+        <div class="result-line"><span>2×</span><strong id="mult2">0 kr.</strong></div>
+        <div class="result-line"><span>3×</span><strong id="mult3">0 kr.</strong></div>
+      </article>
+    </section>
+
+    <section class="card board-card">
+      <div class="board-head">
+        <div>Litur</div>
+        <div>Fjöldi</div>
+        <div>1 á skip</div>
+        <div>2 á skip</div>
+        <div>3 á skip</div>
+      </div>
+      <div id="rows"></div>
+    </section>
+
+    <section class="card small-card">
+      <h2>Kaup / Sala</h2>
+      <div id="referenceList" class="reference-list"></div>
+    </section>
+
+    <section class="card small-card">
+      <h2>Deila með vinum</h2>
+      <p class="note">
+        Þetta er PWA útgáfa. Þegar hún er sett á vefslóð geta vinir þínir opnað hana og valið
+        <strong>Add to Home Screen</strong> / <strong>Bæta á heimaskjá</strong>.
+      </p>
+      <p id="installStatus" class="note strong-note">Ótengdur stuðningur er innifalinn.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
